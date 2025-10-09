@@ -26,7 +26,7 @@ const Login = ({handleLogin}) => {
             value={email}
             onChange={(e)=>setEmail(e.target.value)}
             type="email"
-            className="border-2 border-emerald-600 rounded-full py-3 px-5 text-xl text-black bg-transparent outline-none placeholder:text-gray-400"
+            className="border-2 border-emerald-600 rounded-full py-3 px-5 text-xl text-white bg-transparent outline-none placeholder:text-gray-400"
             placeholder="Enter your email"
           />
           <input
@@ -34,7 +34,7 @@ const Login = ({handleLogin}) => {
             value={password}
             onChange={(e)=> setPassword(e.target.value) }
             type="password"
-            className="mt-3 border-2 border-emerald-600 rounded-full py-3 px-5 text-xl text-black bg-transparent outline-none placeholder:text-gray-400"
+            className="mt-3 border-2 border-emerald-600 rounded-full py-3 px-5 text-xl text-white bg-transparent outline-none placeholder:text-gray-400"
             placeholder="enter an password"
           />
           <button className="border-none mt-5 bg-emerald-600 rounded-full py-3 px-5 text-xl text-white outline-none placeholder:text-white">

@@ -1,8 +1,11 @@
+localStorage.clear();
 const employees = [
   {
     id: 1,
+    firstName: "Aarav",
     email: "employee1@example.com",
     password: "123",
+    taskNumbers: { newTask: 1, active: 1, completed: 1, failed: 2 },
     tasks: [
       {
         taskId: 1,
@@ -10,10 +13,10 @@ const employees = [
         description: "Compile and analyze sales data for Q3.",
         date: "2025-10-05",
         category: "Reports",
-        newTask: true,
-        active: true,
+        newTask: false,
+        active: false,
         completed: false,
-        failed: false,
+        failed: true,
       },
       {
         taskId: 2,
@@ -24,25 +27,27 @@ const employees = [
         newTask: false,
         active: false,
         completed: true,
-        failed: false,
+        failed: true,
       },
-      {
-        taskId: 3,
-        title: "Update CRM Data",
-        description: "Ensure customer records are up to date.",
-        date: "2025-10-07",
-        category: "Data Entry",
-        newTask: true,
-        active: false,
-        completed: false,
-        failed: false,
-      },
+        // {
+        //   taskId: 3,
+        //   title: "Update CRM Data",
+        //   description: "Ensure customer records are up to date.",
+        //   date: "2025-10-07",
+        //   category: "Data Entry",
+        //   newTask: true,
+        //   active: true,
+        //   completed: false,
+        //   failed: true,
+        // },
     ],
   },
   {
     id: 2,
+    firstName: "Ishita",
     email: "employee2@example.com",
     password: "123",
+    taskNumbers: { newTask: 1, active: 1, completed: 0, failed: 0 },
     tasks: [
       {
         taskId: 1,
@@ -61,17 +66,19 @@ const employees = [
         description: "Review code changes from peers in GitHub.",
         date: "2025-10-05",
         category: "Code",
-        newTask: true,
+        newTask: false,
         active: false,
-        completed: false,
+        completed: true,
         failed: false,
       },
     ],
   },
   {
     id: 3,
+    firstName: "Rohan",
     email: "employee3@example.com",
     password: "123",
+    taskNumbers: { newTask: 1, active: 1, completed: 1, failed: 1 },
     tasks: [
       {
         taskId: 1,
@@ -110,8 +117,10 @@ const employees = [
   },
   {
     id: 4,
+    firstName: "Sneha",
     email: "employee4@example.com",
     password: "123",
+    taskNumbers: { newTask: 1, active: 1, completed: 1, failed: 0 },
     tasks: [
       {
         taskId: 1,
@@ -139,8 +148,10 @@ const employees = [
   },
   {
     id: 5,
+    firstName: "Kavya",
     email: "employee5@example.com",
     password: "123",
+    taskNumbers: { newTask: 1, active: 1, completed: 1, failed: 0 },
     tasks: [
       {
         taskId: 1,
@@ -182,6 +193,7 @@ const employees = [
 const admin = [
   {
     id: 1,
+    firstName: "Admin",
     email: "admin@example.com",
     password: "123",
   },
@@ -196,5 +208,5 @@ export const getLocalStorage = () => {
   const employees = JSON.parse(localStorage.getItem("employees"));
   const admin = JSON.parse(localStorage.getItem("admin"));
 
-  return {employees, admin};
+  return { employees, admin };
 };
