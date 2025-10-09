@@ -1,7 +1,5 @@
 # Event Management System
 
-## 🖼️ Screenshots
-
 ### Login Page
 ![Login Page](./src/assets/login.png)
 
