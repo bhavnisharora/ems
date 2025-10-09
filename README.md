@@ -3,10 +3,10 @@
 ## 🖼️ Screenshots
 
 ### Login Page
-![Login Page](./assets/login.png)
+![Login Page](./src/assets/login.png)
 
 ### Admin Dashboard Page
-![Admin Dashboard](./assets/admin-dashboard.png)
+![Admin Dashboard](./src/assets/admin-dashboard.png)
 
 ### Employee Dashboard Page
-![Employee Dashboard](./assets/employee.png)
+![Employee Dashboard](./src/assets/employee.png)
