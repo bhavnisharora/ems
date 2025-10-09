@@ -2,10 +2,12 @@
 
 ## Admin credentials:
 Email: admin@me.com
+
 Password: 123
 
 ## Employee Credentials:
 Email:  employee1@example.com || employee2@example.com || employee3@example.com || employee4@example.com || employee5@example.com
+
 Password: 123
 
 The **Event Management Dashboard** is designed to simplify the process of creating, assigning, and managing events within an organization.
